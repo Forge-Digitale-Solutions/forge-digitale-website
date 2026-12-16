@@ -1,6 +1,6 @@
 ---
-title: Forge Digitale Solutions | Création Web & Dépannage (Médoc - Gironde)
-description: Création de sites internet sur-mesure et solutions informatiques à Saint-Laurent-Médoc. À partir de 500 € TTC.
+title: Forge Digitale Solutions | Sites internet, montage PC et Linux en Gironde
+description: "Développeur indépendant à Saint-Laurent-Médoc : sites internet à partir de 500 € TTC, applications, montage PC et Linux, du Médoc au Bassin d'Arcachon."
 ---
 
 # Forge Digitale Solutions

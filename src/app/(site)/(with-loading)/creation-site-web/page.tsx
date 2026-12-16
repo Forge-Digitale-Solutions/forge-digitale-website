@@ -137,9 +137,11 @@ export default function CreationSiteWebPage() {
           <p>
             Si vous voulez aller plus loin une fois le site en ligne, je peux
             aussi m&rsquo;occuper de l&rsquo;hébergement, du nom de domaine et de
-            la maintenance. Mais rien n&rsquo;est imposé.{" "}
-            <SitePrice /> Le reste dépend de ce que l&rsquo;on définit
-            ensemble. L&rsquo;échange et le devis sont gratuits.
+            la maintenance. Mais rien n&rsquo;est imposé.
+          </p>
+          <p>
+            <SitePrice /> Une boutique en ligne ou une application se chiffre
+            sur devis.
           </p>
           <p>
             Sur un site neuf, l&rsquo;option{" "}

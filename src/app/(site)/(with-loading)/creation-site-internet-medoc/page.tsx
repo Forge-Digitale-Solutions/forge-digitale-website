@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     absolute: "Création de site internet dans le Médoc | Forge Digitale Solutions",
   },
   description:
-    "Anthony Marcelin, développeur indépendant à Saint-Laurent-Médoc. Sites internet pour TPE, vitrine à partir de 500 € TTC, un interlocuteur. Devis gratuit.",
+    "Anthony Marcelin, développeur indépendant à Saint-Laurent-Médoc. Site internet d'une page à partir de 500 € TTC, un seul interlocuteur. Devis gratuit.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     siteName: "Forge Digitale Solutions",
     title: "Création de site internet dans le Médoc | Anthony Marcelin",
     description:
-      "Anthony Marcelin, développeur indépendant à Saint-Laurent-Médoc. Sites internet pour TPE, vitrine à partir de 500 € TTC, un interlocuteur. Devis gratuit.",
+      "Anthony Marcelin, développeur indépendant à Saint-Laurent-Médoc. Site internet d'une page à partir de 500 € TTC, un seul interlocuteur. Devis gratuit.",
   },
 };
 
@@ -144,10 +144,6 @@ export default function CreationSiteInternetMedocPage() {
           </h2>
           <p>
             <SitePrice />
-          </p>
-          <p>
-            L&rsquo;échange et le devis sont gratuits. Les montants fermes, après
-            avoir compris le besoin, pas au forfait.
           </p>
           <p>
             Après la mise en ligne : la maintenance se décide au devis, selon ce que vous voulez. Soit je vous livre le site et vous gérez vous-même l&rsquo;hébergement et les mises à jour. Soit je m&rsquo;en occupe : la maintenance et l&rsquo;hébergement sont alors facturés chaque mois, comme prévu au devis.
