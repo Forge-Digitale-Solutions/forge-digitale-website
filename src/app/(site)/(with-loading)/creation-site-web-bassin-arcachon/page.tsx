@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
+import { SitePrice } from "@/components/SitePrice";
 import { umamiAttrs } from "@/lib/track";
 
 const SITE_URL = "https://forgedigitalesolutions.com";
@@ -191,9 +192,7 @@ export default function BassinPage() {
 
           <h2 className="text-2xl font-bold text-text-strong">Budget</h2>
           <p>
-            Une vitrine claire, avec un espace pour mettre à jour le contenu,
-            commence à partir de 500 € TTC. Le devis suit ce que le site doit
-            vraiment faire. L&rsquo;échange et le devis sont gratuits.
+            <SitePrice />
           </p>
           <p>
             Après la mise en ligne, hébergement et suivi : seulement si vous le

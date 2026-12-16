@@ -138,6 +138,53 @@ export default function DeveloppeurMedocPage() {
             </Link>
             .
           </p>
+
+          <h2 className="text-2xl font-bold text-text-strong">
+            Un développeur web près de Lesparre-Médoc
+          </h2>
+          <p>
+            Je suis basé à Saint-Laurent-Médoc et j&rsquo;interviens à
+            Lesparre-Médoc, Pauillac et Castelnau-de-Médoc. On travaille par
+            téléphone, en visio, ou lors d&rsquo;un rendez-vous dans un lieu
+            public.
+          </p>
+
+          <h3 className="text-xl font-bold text-text-strong">
+            Des projets que j&rsquo;ai développés
+          </h3>
+          <ul className="list-disc pl-6 space-y-2">
+            <li>
+              La Délicieuse, à Cissac-Médoc : boutique en ligne d&rsquo;une
+              épicerie fine.
+            </li>
+            <li>
+              Charcuterie Campagnarde : site vitrine d&rsquo;un commerçant
+              artisanal.
+            </li>
+            <li>
+              Spawnzone : application mobile pour trouver des joueurs près de
+              chez soi, disponible sur l&rsquo;App Store et Google Play.
+            </li>
+          </ul>
+
+          <h3 className="text-xl font-bold text-text-strong">
+            Prix et contact
+          </h3>
+          <p>
+            Un site d&rsquo;une page coûte à partir de 500 € TTC. Une
+            application se chiffre sur devis, gratuit.
+          </p>
+          <p>
+            Téléphone :{" "}
+            <a
+              href="tel:+33645659696"
+              {...umamiAttrs("phone-click", { place: "inline" })}
+              className="text-accent hover:underline"
+            >
+              06 45 65 96 96
+            </a>
+            , du lundi au vendredi, de 8 h 30 à 18 h.
+          </p>
         </div>
 
         <section className="mt-12 pt-8 border-t border-default">

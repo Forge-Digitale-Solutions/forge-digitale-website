@@ -1,9 +1,8 @@
 "use client";
 
-import { useState } from "react";
 import { SectionHeading } from "@/components/ui/section";
-import { motion, AnimatePresence } from "framer-motion";
 import { Plus, Minus } from "lucide-react";
+import { SITE_PRICE_ANSWER } from "@/components/SitePrice";
 import { track } from "@/lib/track";
 
 type FaqItem = {
@@ -22,23 +21,7 @@ const faqData: FaqCategory[] = [
     items: [
       {
         question: "Combien coûte la création d'un site internet ?",
-        answer: (
-          <div className="space-y-4">
-            <p>
-              Il n&apos;y a pas de packs. Une vitrine claire, utile, pensée pour
-              le téléphone, avec un espace pour mettre à jour le contenu, à
-              partir de 500&nbsp;€ TTC.
-            </p>
-            <p>
-              Au-delà, le prix dépend de ce que le site doit vraiment faire :
-              boutique, formulaires avancés, application métier.
-            </p>
-            <p>
-              Le mieux est d&apos;en discuter de vive voix : l&apos;étude de
-              votre projet est gratuite.
-            </p>
-          </div>
-        ),
+        answer: <p>{SITE_PRICE_ANSWER}</p>,
       },
       {
         question:
@@ -248,19 +231,6 @@ const faqData: FaqCategory[] = [
 ];
 
 export function Faq() {
-  const [openItem, setOpenItem] = useState<string | null>(null);
-
-  const toggleItem = (catIndex: number, itemIndex: number) => {
-    const key = `${catIndex}-${itemIndex}`;
-    if (openItem === key) {
-      setOpenItem(null);
-      return;
-    }
-    const question = faqData[catIndex]?.items[itemIndex]?.question;
-    if (question) track("faq-open", { question });
-    setOpenItem(key);
-  };
-
   return (
     <section
       id="faq"
@@ -289,50 +259,31 @@ export function Faq() {
                 {category.title}
               </h3>
               <div className="space-y-4">
-                {category.items.map((item, itemIndex) => {
-                  const isOpen = openItem === `${catIndex}-${itemIndex}`;
-                  const contentId = `faq-content-${catIndex}-${itemIndex}`;
-                  return (
-                    <div
-                      key={itemIndex}
-                      className="border border-default rounded-lg bg-surface-card overflow-hidden transition-colors hover:border-strong"
-                    >
-                      <button
-                        onClick={() => toggleItem(catIndex, itemIndex)}
-                        className="w-full flex items-center justify-between p-6 text-left focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2 rounded-t-lg transition-colors"
-                        aria-expanded={isOpen}
-                        aria-controls={contentId}
-                      >
-                        <span className="text-text-strong font-medium text-lg pr-4">
-                          {item.question}
-                        </span>
-                        <span
-                          className="text-accent shrink-0"
-                          aria-hidden="true"
-                        >
-                          {isOpen ? <Minus size={20} /> : <Plus size={20} />}
-                        </span>
-                      </button>
-
-                      <AnimatePresence>
-                        {isOpen && (
-                          <motion.div
-                            id={contentId}
-                            initial={{ height: 0, opacity: 0 }}
-                            animate={{ height: "auto", opacity: 1 }}
-                            exit={{ height: 0, opacity: 0 }}
-                            transition={{ duration: 0.3 }}
-                            role="region"
-                          >
-                            <div className="px-6 pb-6 text-soft leading-relaxed border-t border-default pt-4 text-sm md:text-base">
-                              {item.answer}
-                            </div>
-                          </motion.div>
-                        )}
-                      </AnimatePresence>
+                {category.items.map((item) => (
+                  <details
+                    key={item.question}
+                    name="faq-accueil"
+                    onToggle={(event) => {
+                      if (event.currentTarget.open) {
+                        track("faq-open", { question: item.question });
+                      }
+                    }}
+                    className="group border border-default rounded-lg bg-surface-card overflow-hidden transition-colors hover:border-strong"
+                  >
+                    <summary className="flex cursor-pointer list-none items-center justify-between p-6 text-left focus-visible:outline-2 focus-visible:outline-accent focus-visible:-outline-offset-2 rounded-lg transition-colors [&::-webkit-details-marker]:hidden">
+                      <span className="text-text-strong font-medium text-lg pr-4">
+                        {item.question}
+                      </span>
+                      <span className="text-accent shrink-0" aria-hidden="true">
+                        <Plus size={20} className="group-open:hidden" />
+                        <Minus size={20} className="hidden group-open:block" />
+                      </span>
+                    </summary>
+                    <div className="px-6 pb-6 text-soft leading-relaxed border-t border-default pt-4 text-sm md:text-base">
+                      {item.answer}
                     </div>
-                  );
-                })}
+                  </details>
+                ))}
               </div>
             </div>
           ))}

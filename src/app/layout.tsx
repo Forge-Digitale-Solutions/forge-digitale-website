@@ -29,11 +29,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     default:
-      "Forge Digitale Solutions | Création Web & Dépannage (Médoc - Gironde)",
+      "Forge Digitale Solutions | Sites internet, montage PC et Linux en Gironde",
     template: "%s | Forge Digitale Solutions",
   },
   description:
-    "Expert numérique en Gironde : sites internet sur-mesure, dépannage, Linux et PC gamer. Basé à Saint-Laurent-Médoc, du Bassin d'Arcachon à Bordeaux.",
+    "Développeur indépendant à Saint-Laurent-Médoc : sites internet à partir de 500 € TTC, applications, montage PC et Linux, du Médoc au Bassin d'Arcachon.",
   keywords: [
     "Informaticien Saint-Laurent-Médoc",
     "Création site web Médoc",
@@ -51,9 +51,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "fr_FR",
     url: `${SITE_URL}/`,
-    title: "Forge Digitale Solutions | Création Web & Dépannage (Médoc - Gironde)",
+    title: "Forge Digitale Solutions | Sites internet, montage PC et Linux en Gironde",
     description:
-      "Web & Hardware. Solutions sur-mesure pour les professionnels et particuliers du Médoc au Bassin d'Arcachon.",
+      "Développeur indépendant à Saint-Laurent-Médoc : sites internet à partir de 500 € TTC, applications, montage PC et Linux, du Médoc au Bassin d'Arcachon.",
     siteName: "Forge Digitale Solutions",
     images: [
       {
