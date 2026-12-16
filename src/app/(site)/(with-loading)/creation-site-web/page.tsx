@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
+import { SitePrice } from "@/components/SitePrice";
 import { umamiAttrs } from "@/lib/track";
 
 const SITE_URL = "https://forgedigitalesolutions.com";
@@ -136,10 +137,11 @@ export default function CreationSiteWebPage() {
           <p>
             Si vous voulez aller plus loin une fois le site en ligne, je peux
             aussi m&rsquo;occuper de l&rsquo;hébergement, du nom de domaine et de
-            la maintenance. Mais rien n&rsquo;est imposé. Les tarifs commencent
-            à partir de 500 € TTC pour une vitrine, avec un espace pour mettre à
-            jour le contenu. Le reste dépend de ce que l&rsquo;on définit
-            ensemble. L&rsquo;échange et le devis sont gratuits.
+            la maintenance. Mais rien n&rsquo;est imposé.
+          </p>
+          <p>
+            <SitePrice /> Une boutique en ligne ou une application se chiffre
+            sur devis.
           </p>
           <p>
             Sur un site neuf, l&rsquo;option{" "}

@@ -65,7 +65,7 @@ export function Hero({ latestPost }: { latestPost?: LatestPostLink | null }) {
               transition={{ duration: 0.6, ease: "easeOut" }}
               className="fds-eyebrow mb-6"
             >
-              01 / Créateur de sites · Médoc
+              01 / L&rsquo;Artisanat Numérique au service du Médoc
             </motion.p>
 
             <motion.h1
@@ -74,8 +74,8 @@ export function Hero({ latestPost }: { latestPost?: LatestPostLink | null }) {
               transition={{ duration: 0.7, delay: 0.05, ease: "easeOut" }}
               className="font-display text-2xl font-bold uppercase leading-[1.04] tracking-tight text-text-strong text-balance sm:text-4xl md:text-5xl"
             >
-              L&rsquo;Artisanat Numérique{" "}
-              <span className="text-accent">au service du Médoc</span>
+              Création de sites internet et d&rsquo;applications{" "}
+              <span className="text-accent">dans le Médoc</span>
             </motion.h1>
 
             <motion.p

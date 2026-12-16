@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
+import { SitePrice } from "@/components/SitePrice";
 import { umamiAttrs } from "@/lib/track";
 
 const SITE_URL = "https://forgedigitalesolutions.com";
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
     absolute: "Création de site internet dans le Médoc | Forge Digitale Solutions",
   },
   description:
-    "Anthony Marcelin, développeur indépendant à Saint-Laurent-Médoc. Sites internet pour TPE, vitrine à partir de 500 € TTC, un interlocuteur. Devis gratuit.",
+    "Anthony Marcelin, développeur indépendant à Saint-Laurent-Médoc. Site internet d'une page à partir de 500 € TTC, un seul interlocuteur. Devis gratuit.",
   alternates: { canonical: PAGE_URL },
   openGraph: {
     type: "website",
@@ -21,7 +22,7 @@ export const metadata: Metadata = {
     siteName: "Forge Digitale Solutions",
     title: "Création de site internet dans le Médoc | Anthony Marcelin",
     description:
-      "Anthony Marcelin, développeur indépendant à Saint-Laurent-Médoc. Sites internet pour TPE, vitrine à partir de 500 € TTC, un interlocuteur. Devis gratuit.",
+      "Anthony Marcelin, développeur indépendant à Saint-Laurent-Médoc. Site internet d'une page à partir de 500 € TTC, un seul interlocuteur. Devis gratuit.",
   },
 };
 
@@ -142,14 +143,7 @@ export default function CreationSiteInternetMedocPage() {
             L&rsquo;ordre de prix
           </h2>
           <p>
-            Une vitrine claire, utile, pensée pour le téléphone, avec un espace
-            pour mettre à jour le contenu, à partir de 500 € TTC. Pas de packs. Le
-            devis suit ce que le site doit vraiment faire : quelques pages, un
-            formulaire, ou plus.
-          </p>
-          <p>
-            L&rsquo;échange et le devis sont gratuits. Les montants fermes, après
-            avoir compris le besoin, pas au forfait.
+            <SitePrice />
           </p>
           <p>
             Après la mise en ligne : la maintenance se décide au devis, selon ce que vous voulez. Soit je vous livre le site et vous gérez vous-même l&rsquo;hébergement et les mises à jour. Soit je m&rsquo;en occupe : la maintenance et l&rsquo;hébergement sont alors facturés chaque mois, comme prévu au devis.

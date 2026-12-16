@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
+import { SITE_PRICE_FULL, SitePrice } from "@/components/SitePrice";
 import { umamiAttrs } from "@/lib/track";
 
 const SITE_URL = "https://forgedigitalesolutions.com";
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
 const qa = [
   {
     q: "Combien coûte la création d’un site internet ?",
-    a: "Il n’y a pas de packs. Une vitrine claire, utile, pensée pour le téléphone, avec un espace pour mettre à jour le contenu, à partir de 500 € TTC. Au-delà, le prix dépend de ce que le site doit vraiment faire : boutique, formulaires avancés, application métier. Le devis est gratuit.",
+    a: SITE_PRICE_FULL,
   },
   {
     q: "Combien de pages ? Est-ce que je mets à jour tout seul ?",
@@ -193,11 +194,7 @@ export default function FaqPage() {
             <h2 className="text-2xl font-bold text-text-strong">Création web</h2>
             <Qa q="Combien coûte la création d’un site internet ?">
               <p>
-                Il n&rsquo;y a pas de packs. Une vitrine claire, utile, pensée
-                pour le téléphone, avec un espace pour mettre à jour le contenu,
-                à partir de 500 € TTC. Au-delà, le prix dépend de ce que le site
-                doit vraiment faire : boutique, formulaires avancés, application
-                métier. Devis gratuit. Voir{" "}
+                <SitePrice /> Voir{" "}
                 <Link href="/creation-site-web/" className="text-accent hover:underline">
                   création de site web
                 </Link>{" "}
@@ -363,8 +360,8 @@ export default function FaqPage() {
           <section className="space-y-6">
             <h2 className="text-2xl font-bold text-text-strong">Devis et paiement</h2>
             <p>
-              Devis gratuit. Montants fermes : à partir de 500 € TTC pour une
-              vitrine, 149 € TTC montage, 69 € TTC Renaissance. Le reste au cas par cas.
+              Devis gratuit. À partir de 500 € TTC pour un site d&rsquo;une page,
+              149 € TTC montage, 69 € TTC Renaissance. Le reste au cas par cas.
               Cadre :{" "}
               <Link href="/cgv/" className="text-accent hover:underline">
                 CGV
