@@ -10,7 +10,7 @@ const PAGE_URL = `${SITE_URL}/creation-site-web-bassin-arcachon/`;
 
 const TITLE = "Création de site internet à Arcachon et sur le Bassin";
 const DESCRIPTION =
-  "Création de site internet à Arcachon et sur le Bassin d’Arcachon. Vitrine claire, lisible sur téléphone, pour une association ou un commerce.";
+  "Création et refonte de site internet pour les commerces et associations du Bassin d’Arcachon. Un site d’une page à partir de 500 € TTC, puis sur devis.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -102,6 +102,34 @@ export default function BassinPage() {
             </Link>
             . Ici, l&rsquo;ancrage, c&rsquo;est le Bassin, et un projet déjà
             livré à La Teste-de-Buch.
+          </p>
+
+          <h2 className="text-2xl font-bold text-text-strong">
+            Refaire le site internet de votre commerce sur le Bassin
+            d&rsquo;Arcachon
+          </h2>
+          <p>
+            Si votre site se lit mal sur téléphone, ou si vous ne pouvez plus
+            changer vos horaires vous-même, je peux refaire le site de votre
+            commerce à Arcachon, La Teste-de-Buch, Gujan-Mestras,
+            Andernos-les-Bains et dans les autres communes du Bassin.
+          </p>
+          <p>
+            Je regarde d&rsquo;abord quelles pages garder, quelles photos
+            réutiliser et qui est titulaire du nom de domaine. Si une correction
+            suffit, je vous le dis avant de chiffrer une refonte.
+          </p>
+          <p>
+            Si on refait le site, je le prépare sur une adresse de test. À la
+            mise en ligne, je redirige les anciennes adresses vers les nouvelles
+            pages. Les étapes sont décrites dans l&rsquo;article{" "}
+            <Link
+              href="/blog/refonte-site-internet/"
+              className="text-accent hover:underline"
+            >
+              Refonte de site internet
+            </Link>
+            .
           </p>
 
           <h2 className="text-2xl font-bold text-text-strong">
