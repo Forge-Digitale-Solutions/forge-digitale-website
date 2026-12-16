@@ -10,7 +10,7 @@ const PAGE_URL = `${SITE_URL}/site-internet-artisan-medoc/`;
 
 const TITLE = "Site internet pour artisan et commerçant dans le Médoc";
 const DESCRIPTION =
-  "Site vitrine pour artisans et commerces du Médoc, comme la Charcuterie Campagnarde. À partir de 500 € TTC, puis sur devis.";
+  "Site internet pour artisans et commerces du Médoc, comme la Charcuterie Campagnarde. Une page à partir de 500 € TTC, puis sur devis.";
 
 export const metadata: Metadata = {
   title: TITLE,
