@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
+import { SitePrice } from "@/components/SitePrice";
 import { umamiAttrs } from "@/lib/track";
 
 const SITE_URL = "https://forgedigitalesolutions.com";
@@ -142,10 +143,7 @@ export default function CreationSiteInternetMedocPage() {
             L&rsquo;ordre de prix
           </h2>
           <p>
-            Une vitrine claire, utile, pensée pour le téléphone, avec un espace
-            pour mettre à jour le contenu, à partir de 500 € TTC. Pas de packs. Le
-            devis suit ce que le site doit vraiment faire : quelques pages, un
-            formulaire, ou plus.
+            <SitePrice />
           </p>
           <p>
             L&rsquo;échange et le devis sont gratuits. Les montants fermes, après

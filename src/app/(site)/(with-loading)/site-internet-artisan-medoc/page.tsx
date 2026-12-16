@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
+import { SitePrice } from "@/components/SitePrice";
 import { umamiAttrs } from "@/lib/track";
 
 const SITE_URL = "https://forgedigitalesolutions.com";
@@ -187,9 +188,7 @@ export default function ArtisanPage() {
 
           <h2 className="text-2xl font-bold text-text-strong">Budget</h2>
           <p>
-            Une vitrine claire, avec un espace pour mettre à jour le contenu, à
-            partir de 500 € TTC. Devis après un échange. Pas de catalogue de
-            formules.
+            <SitePrice />
           </p>
           <p>
             Maintenance et hébergement : seulement si vous le voulez, au cas par
