@@ -333,6 +333,76 @@ export default function SiteInternetMariagePage() {
             </ol>
           </section>
 
+          <section aria-labelledby="titre-region">
+            <h2 id="titre-region" className={h2Class}>
+              Se marier dans le Médoc ou sur le Bassin
+            </h2>
+            <p className="mb-4">
+              Une partie de vos invités ne connaît sans doute pas la région.
+              Voici ce que je vous conseille d&apos;indiquer sur votre site.
+            </p>
+            <ul className="list-disc pl-5 space-y-2">
+              <li>
+                <strong>Venir dans le Médoc</strong> : en train, la ligne 42
+                part de Bordeaux et va jusqu&apos;au Verdon-sur-Mer, en passant
+                par Lesparre et Soulac-sur-Mer. Depuis l&apos;autre rive de
+                l&apos;estuaire, deux bacs évitent le détour par Bordeaux :
+                Royan - Le Verdon et Blaye - Lamarque. Les horaires changent
+                selon la saison, vérifiez-les sur{" "}
+                <a
+                  href="https://www.gironde.fr/les-mobilites/les-bacs-girondins-ferries"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent underline underline-offset-4"
+                >
+                  la page des bacs du Département
+                </a>
+                .
+              </li>
+              <li>
+                <strong>Venir sur le Bassin</strong> : le train relie Bordeaux à
+                Arcachon et s&apos;arrête à Gujan-Mestras et à La Teste-de-Buch.
+                Pour le Cap Ferret, des{" "}
+                <a
+                  href="https://bateliers-arcachon.com/navettes/arcachon-cap-ferret/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent underline underline-offset-4"
+                >
+                  navettes en bateau
+                </a>{" "}
+                partent d&apos;Arcachon.
+              </li>
+              <li>
+                <strong>Où dormir</strong> : proposez plusieurs adresses près de
+                la fête, à différents prix. Les offices de tourisme listent les
+                hébergements{" "}
+                <a
+                  href="https://www.medoc-atlantique.com/tous-les-hebergements/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent underline underline-offset-4"
+                >
+                  du Médoc Atlantique
+                </a>{" "}
+                et{" "}
+                <a
+                  href="https://bassin-arcachon.com/ou-dormir/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent underline underline-offset-4"
+                >
+                  du Bassin d&apos;Arcachon
+                </a>
+                .
+              </li>
+            </ul>
+            <p className="mt-4">
+              Vous me donnez vos adresses et vos conseils, je les mets en page
+              sur votre site.
+            </p>
+          </section>
+
           <section aria-labelledby="titre-questions">
             <h2 id="titre-questions" className={h2Class}>
               Vos questions
