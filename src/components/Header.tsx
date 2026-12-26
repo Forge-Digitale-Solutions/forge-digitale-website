@@ -10,6 +10,7 @@ import { umamiAttrs } from "@/lib/track";
 
 const serviceLinks = [
   { name: "Création de site web", href: "/creation-site-web" },
+  { name: "Site internet de mariage", href: "/site-internet-mariage" },
   { name: "Maintenance de site web", href: "/maintenance-site-web" },
   { name: "Pack Agent Ready", href: "/services/agent-ready" },
   { name: "Développeur dans le Médoc", href: "/developpeur-medoc" },
@@ -184,7 +185,7 @@ export function Header() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="absolute top-full left-0 w-full bg-surface-raised border-b border-default lg:hidden flex flex-col p-6 gap-2 shadow-lg"
+            className="absolute top-full left-0 w-full max-h-[calc(100dvh-5.5rem)] overflow-y-auto bg-surface-raised border-b border-default lg:hidden flex flex-col p-6 gap-2 shadow-lg"
           >
             <button
               type="button"
@@ -209,7 +210,7 @@ export function Header() {
                   animate={{ height: "auto", opacity: 1 }}
                   exit={{ height: 0, opacity: 0 }}
                   transition={{ duration: 0.2, ease: "easeOut" }}
-                  className="overflow-hidden flex flex-col"
+                  className="shrink-0 overflow-hidden flex flex-col"
                 >
                   {serviceLinks.map((link) => (
                     <Link
