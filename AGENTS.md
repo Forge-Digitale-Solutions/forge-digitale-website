@@ -56,7 +56,7 @@ src/
 │   ├── layout.tsx
 │   ├── page.tsx
 │   ├── cgv/ confidentialite/ mentions-legales/ faq/
-│   ├── creation-site-web/ maintenance-site-web/ montage-pc/ installation-linux/
+│   ├── creation-site-web/ site-internet-mariage/ maintenance-site-web/ montage-pc/ installation-linux/
 │   ├── creation-site-internet-medoc/ developpeur-medoc/
 │   ├── site-internet-artisan-medoc/ creation-site-web-bassin-arcachon/
 │   ├── rendez-vous-saint-laurent-medoc/

@@ -43,6 +43,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/site-internet-mariage/"
+                  className="hover:text-accent focus-visible:text-accent focus-visible:outline-1 focus-visible:outline-accent rounded transition-colors"
+                >
+                  Site de mariage
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/maintenance-site-web"
                   aria-label="Maintenance et hébergement de site web"
                   className="hover:text-accent focus-visible:text-accent focus-visible:outline-1 focus-visible:outline-accent rounded transition-colors"

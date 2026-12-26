@@ -47,10 +47,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   };
 
   const servicePages = [
-    { route: "/creation-site-web", lastModified: "2026-09-07" },
+    { route: "/creation-site-web", lastModified: "2026-12-26" },
+    { route: "/site-internet-mariage", lastModified: "2026-12-26" },
     { route: "/developpeur-medoc", lastModified: "2026-06-02" },
     { route: "/maintenance-site-web", lastModified: "2026-08-23" },
-    { route: "/zone-intervention", lastModified: "2026-10-30" },
+    { route: "/zone-intervention", lastModified: "2026-12-26" },
     { route: "/services/agent-ready", lastModified: "2026-09-28" },
     { route: "/installation-linux", lastModified: "2026-09-07" },
     { route: "/montage-pc", lastModified: "2026-09-07" },

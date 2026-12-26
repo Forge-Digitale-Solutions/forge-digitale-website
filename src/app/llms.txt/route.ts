@@ -17,6 +17,7 @@ const STATIC_BODY = `# Forge Digitale Solutions
 - [Création de site internet Médoc](https://forgedigitalesolutions.com/creation-site-internet-medoc/) : offre locale Médoc
 - [Site web Bassin d'Arcachon](https://forgedigitalesolutions.com/creation-site-web-bassin-arcachon/) : offre Bassin
 - [Site internet artisan Médoc](https://forgedigitalesolutions.com/site-internet-artisan-medoc/) : artisans et métiers de bouche
+- [Site internet de mariage](https://forgedigitalesolutions.com/site-internet-mariage/) : programme, accès, hébergements et réponses des invités. 199 € TTC, tarif de lancement pour les 5 premiers couples, puis 249 € TTC
 - [Maintenance de site web](https://forgedigitalesolutions.com/maintenance-site-web/) : hébergement, mises à jour, suivi
 - [Zone d'intervention](https://forgedigitalesolutions.com/zone-intervention/) : Médoc, Bassin d'Arcachon, Bordeaux, modes de rendez-vous et horaires
 - [Pack Agent Ready](https://forgedigitalesolutions.com/services/agent-ready/) : à partir de 190 € TTC. Formules, option site neuf et TVA : sur cette page.
@@ -58,7 +59,7 @@ const STATIC_BODY = `# Forge Digitale Solutions
 - [Confidentialité](https://forgedigitalesolutions.com/confidentialite/)
 
 <!-- Robots IA autorisés : GPTBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google-Extended, etc. -->
-<!-- Dernière mise à jour : 2026-10-30 -->
+<!-- Dernière mise à jour : 2026-12-26 -->
 `;
 
 const plainHeaders = {

@@ -40,6 +40,7 @@ Formulaire de contact, succès seulement. Deux chemins : envoi par le visiteur, 
 
 - `service` : sujet, seulement s'il fait partie de la liste fixe. Sinon la propriété est absente.
   - `Demande de Devis Web`
+  - `Site de mariage`
   - `Pack Agent Ready`
   - `Montage PC`
   - `Dépannage / Maintenance`
