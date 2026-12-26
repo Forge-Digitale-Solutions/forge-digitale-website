@@ -72,7 +72,7 @@ export function Reviews({ data }: { data: PlaceInfo | null }) {
 
   const googleUrl = placeId.startsWith("ChIJ")
     ? `https://www.google.com/maps/search/?api=1&query=Forge+Digitale+Solutions&query_place_id=${placeId}`
-    : "https://www.google.com/maps/place/Forge+Digitale+Solutions/data=!16s%2Fg%2F11zbjsx1hc";
+    : "https://www.google.com/maps?cid=16966395166475859172";
 
   const review = reviews[current];
 
