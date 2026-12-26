@@ -207,6 +207,10 @@ export default function SiteInternetMariagePage() {
           <h1 className="text-3xl md:text-5xl font-bold text-text-strong mb-6 leading-tight">
             Votre site internet de mariage
           </h1>
+          <p className="mb-4 text-lg text-soft leading-relaxed">
+            Vous vous mariez dans le Médoc ou sur le Bassin d&apos;Arcachon ? Je
+            crée le site de votre mariage.
+          </p>
           <p className="text-lg text-soft leading-relaxed">
             Un seul lien à envoyer à vos invités. Ils y trouvent le programme,
             les accès et où dormir, puis ils vous répondent en ligne. Vous

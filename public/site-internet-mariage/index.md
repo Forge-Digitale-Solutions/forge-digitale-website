@@ -5,6 +5,8 @@ description: "Un site de mariage créé pour vous : programme, accès, hébergem
 
 # Votre site internet de mariage
 
+Vous vous mariez dans le Médoc ou sur le Bassin d'Arcachon ? Je crée le site de votre mariage.
+
 Un seul lien à envoyer à vos invités. Ils y trouvent le programme, les accès et où dormir, puis ils vous répondent en ligne. Vous récupérez toutes les réponses dans un tableau, prêt pour le traiteur.
 
 **199 € TTC**
