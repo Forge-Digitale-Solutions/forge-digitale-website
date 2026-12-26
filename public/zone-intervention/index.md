@@ -4,7 +4,7 @@ h1: "Où intervient Forge Digitale Solutions : Médoc, Bassin d'Arcachon et Bord
 metaDescription: "Forge Digitale Solutions travaille dans le Médoc, sur le Bassin d'Arcachon et à Bordeaux : visio, téléphone ou lieu public, du lundi au vendredi."
 slug: "/zone-intervention/"
 date: "2026-10-30"
-lastModified: "2026-10-30"
+lastModified: "2026-12-26"
 image: ""
 ---
 
@@ -33,6 +33,7 @@ Réalisation livrée : le site du [Rugby Handi Sud Bassin](https://rhsb.fr), à 
 Pas d'accueil du public : le bureau n'est ni une boutique ni un local ouvert. La fiche Google est donc déclarée en zone desservie, sans adresse affichée. Google demande d'ailleurs de retirer l'adresse de la fiche quand on n'accueille pas de clients dans ses locaux ([aide Fiche d'établissement Google](https://support.google.com/business/answer/9157481?hl=fr)).
 
 - **Pour un site internet** : on échange en visio, par téléphone, ou lors d'un rendez-vous dans un lieu public (un café, un espace de travail partagé), sur un créneau fixé ensemble.
+- Pour un [site de mariage](/site-internet-mariage/), tout peut se faire par téléphone ou en visio.
 - **Pour un montage PC ou une installation Linux** : je récupère la machine sur rendez-vous. On ne la dépose pas sans créneau.
 - **Le premier échange et le devis** sont gratuits.
 
