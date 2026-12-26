@@ -210,7 +210,7 @@ export function Header() {
                   animate={{ height: "auto", opacity: 1 }}
                   exit={{ height: 0, opacity: 0 }}
                   transition={{ duration: 0.2, ease: "easeOut" }}
-                  className="overflow-hidden flex flex-col"
+                  className="shrink-0 overflow-hidden flex flex-col"
                 >
                   {serviceLinks.map((link) => (
                     <Link
