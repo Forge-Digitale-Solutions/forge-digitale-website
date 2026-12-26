@@ -67,7 +67,7 @@ const included = [
   "L'export des réponses dans un tableau",
   "Vos couleurs et vos photos sur le modèle choisi",
   "Un aller-retour de corrections avant la mise en ligne",
-  "L'hébergement jusqu'à un an après le mariage",
+  "L'hébergement jusqu'à un an après la souscription",
   "Un site absent des résultats de Google",
 ];
 
