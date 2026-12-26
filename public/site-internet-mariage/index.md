@@ -57,6 +57,16 @@ Vous choisissez le modèle, je l'adapte avec vos textes, vos informations, vos c
 3. Je crée le site, livré en 10 jours ouvrés après réception de vos textes et photos. Vous le relisez et je fais les corrections.
 4. Le site est en ligne : vous envoyez le lien et vos invités vous répondent.
 
+## Se marier dans le Médoc ou sur le Bassin
+
+Une partie de vos invités ne connaît sans doute pas la région. Voici ce que je vous conseille d'indiquer sur votre site.
+
+- **Venir dans le Médoc** : en train, la ligne 42 part de Bordeaux et va jusqu'au Verdon-sur-Mer, en passant par Lesparre et Soulac-sur-Mer. Depuis l'autre rive de l'estuaire, deux bacs évitent le détour par Bordeaux : Royan - Le Verdon et Blaye - Lamarque. Les horaires changent selon la saison, vérifiez-les sur [la page des bacs du Département](https://www.gironde.fr/les-mobilites/les-bacs-girondins-ferries).
+- **Venir sur le Bassin** : le train relie Bordeaux à Arcachon et s'arrête à Gujan-Mestras et à La Teste-de-Buch. Pour le Cap Ferret, des [navettes en bateau](https://bateliers-arcachon.com/navettes/arcachon-cap-ferret/) partent d'Arcachon.
+- **Où dormir** : proposez plusieurs adresses près de la fête, à différents prix. Les offices de tourisme listent les hébergements [du Médoc Atlantique](https://www.medoc-atlantique.com/tous-les-hebergements/) et [du Bassin d'Arcachon](https://bassin-arcachon.com/ou-dormir/).
+
+Vous me donnez vos adresses et vos conseils, je les mets en page sur votre site.
+
 ## Vos questions
 
 ### Pourquoi ne pas utiliser un outil gratuit ?
