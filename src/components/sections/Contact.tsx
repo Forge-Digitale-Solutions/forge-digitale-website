@@ -21,6 +21,7 @@ const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 const CONTACT_SERVICES = [
   "Demande de Devis Web",
+  "Site de mariage",
   "Pack Agent Ready",
   "Montage PC",
   "Dépannage / Maintenance",

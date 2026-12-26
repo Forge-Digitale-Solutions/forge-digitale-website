@@ -198,6 +198,13 @@ export default function ZoneInterventionPage() {
               café, un espace de travail partagé), sur un créneau fixé ensemble.
             </li>
             <li>
+              Pour un{" "}
+              <Link href="/site-internet-mariage/" className={linkClass}>
+                site de mariage
+              </Link>
+              , tout peut se faire par téléphone ou en visio.
+            </li>
+            <li>
               <strong>Pour un montage PC ou une installation Linux</strong> : je
               récupère la machine sur rendez-vous. On ne la dépose pas sans
               créneau.

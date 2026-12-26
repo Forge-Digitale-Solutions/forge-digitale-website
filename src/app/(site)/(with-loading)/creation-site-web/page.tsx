@@ -206,6 +206,16 @@ export default function CreationSiteWebPage() {
             </Link>
             .
           </p>
+        <p className="mt-6 text-lg text-soft leading-relaxed">
+          Vous vous mariez ? J&rsquo;ai une offre à part pour votre{" "}
+          <Link
+            href="/site-internet-mariage/"
+            className="text-accent hover:underline"
+          >
+            site internet de mariage
+          </Link>
+          .
+        </p>
         <div className="mt-12 p-6 rounded-lg bg-surface-card border border-default">
           <p className="text-muted text-sm mb-3">À lire avant de vous lancer</p>
           <ul className="space-y-2">

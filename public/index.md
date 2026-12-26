@@ -10,6 +10,7 @@ Artisanat numérique dans le Médoc. Anthony Marcelin crée des sites web et des
 ## Offre
 
 - **Création de site web** : à partir de **500 € TTC** - [détail](https://forgedigitalesolutions.com/creation-site-web/)
+- **Site internet de mariage** - [détail](https://forgedigitalesolutions.com/site-internet-mariage/)
 - **Maintenance de site** - [détail](https://forgedigitalesolutions.com/maintenance-site-web/)
 - **Pack Agent Ready** : à partir de **190 € TTC** - [détail](https://forgedigitalesolutions.com/services/agent-ready/)
 - **Installation Linux Mint** (forfait Renaissance 69 € TTC) - [détail](https://forgedigitalesolutions.com/installation-linux/)
